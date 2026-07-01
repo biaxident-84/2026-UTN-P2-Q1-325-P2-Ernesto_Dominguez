@@ -1,1 +1,11 @@
 ===== Reporte de prestamos Activos =====
+Fecha prestamo: 2026-06-30
+ID: 1
+Cantidad de socios: Persona{nombre=Ernesto, apellido=Dominguez, dni=123456}
+email=dominguez@gmai.com
+Cantidad de libros: 
+=== Libro ====
+codigo=11, titulo=la Odisea, autor=Homero, anio=1970, disponible=false
+Cantidad de prestamos: 365
+Estado: Activo
+-------------------------------------------------
